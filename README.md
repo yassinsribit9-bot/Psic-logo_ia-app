@@ -1,2 +1,3 @@
 # Psic-logo_ia-app
 PLAY_STORE_JSON
+PLAY_STORE_JSON
